@@ -2,6 +2,9 @@
 
 A dummy plugin: it installs no service of its own.
 
+> **Disclaimer:** use this plugin at your own risk. The author takes no responsibility for any damage to the printer,
+> to prints, to property or to people caused by using it.
+
 Its only purpose is to add a **KlipperScreen Server** button to the dashboards of
 **api-server** (SoC) and **Mode Monitor** (Tunneled), pointing to:
 
