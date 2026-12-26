@@ -1,7 +1,8 @@
 {
   "id": "klipperscreen-server",
   "name": "KlipperScreen Server",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Link to the KlipperScreen remote view running on the SBC.",
-  "open_link": "http://opencreatorsbc.local:8085"
+  "open_link": "http://opencreatorsbc.local:8085",
+  "scripts": {"install": "install.sh", "update": "update.sh"}
 }
