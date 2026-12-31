@@ -1,7 +1,7 @@
 {
   "id": "klipperscreen-server",
   "name": "KlipperScreen Server",
-  "version": "1.0.3",
+  "version": "1.1.0",
   "description": "Link to the KlipperScreen remote view running on the SBC.",
   "install_on": "printer",
   "requires": {
