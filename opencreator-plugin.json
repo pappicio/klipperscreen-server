@@ -2,7 +2,7 @@
   "id": "klipperscreen-server",
   "name": "KlipperScreen Server",
   "version": "1.1.0",
-  "description": "Link to the KlipperScreen remote view running on the SBC.",
+  "description": "Link to the KlipperScreen remote view running on the SBC. Provided as is, without any warranty: the author accepts no liability of any kind for any damage. Whoever installs or uses it does so at their own risk and under their own full responsibility.",
   "install_on": "printer",
   "requires": {
     "models": ["Creator5", "Creator5Pro"],
